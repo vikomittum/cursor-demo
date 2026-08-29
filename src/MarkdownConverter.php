@@ -15,7 +15,7 @@ final class MarkdownConverter
     public function __construct()
     {
         $environment = new Environment([
-            'html_input' => 'escape',
+            'html_input' => 'allow',
         ]);
         $environment->addExtension(new CommonMarkCoreExtension());
         $this->converter = new LeagueMarkdownConverter($environment);
