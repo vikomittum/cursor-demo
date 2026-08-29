@@ -13,8 +13,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $markdown = (string) ($_POST['markdown'] ?? '');
     $html = (new MarkdownConverter())->toHtml($markdown);
 }
-
-$escapedMarkdown = htmlspecialchars($markdown, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -76,7 +74,7 @@ $escapedMarkdown = htmlspecialchars($markdown, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF
         <div class="layout">
             <div>
                 <label for="markdown">Markdown</label>
-                <textarea id="markdown" name="markdown"><?= $escapedMarkdown ?></textarea>
+                <textarea id="markdown" name="markdown"><?= $markdown ?></textarea>
                 <div class="actions">
                     <button type="submit">Convertir</button>
                 </div>
