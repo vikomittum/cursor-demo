@@ -1,0 +1,8 @@
+---
+description: Convenciones del proyecto
+alwaysApply: true
+---
+- Stack: PHP 8 / Magento. No tocar la BBDD espejo de producción.
+- Escribe siempre un test antes de dar una tarea por hecha.
+- Mensajes de commit en español, imperativo y cortos.
+- Si falta información, pregúntame; no inventes.
